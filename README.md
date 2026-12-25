@@ -22,7 +22,7 @@
 
 I work across the AI application stack—from retrieval and document intelligence to agentic workflows, backend services, and product interfaces. My focus is the engineering that makes AI systems dependable: evidence quality, deterministic business logic, authorization boundaries, asynchronous execution, observability, and evaluation.
 
-**Current role:** Associate Software Engineer — AI/ML  
+**Current role:** Software Engineer — AI/ML  
 **Education:** M.Sc. Data Science, VIT-AP University
 
 ## Selected projects
