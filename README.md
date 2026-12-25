@@ -117,18 +117,6 @@ A React, TypeScript and Vite foundation for shared API clients, session mechanic
 
 A read-only evaluation and application-activity service with deterministic replay packs for EvidenceFlow and QuoteSense, plus bounded workflow and application telemetry. Synthetic evaluation fixtures are kept distinct from live application activity and model-performance claims.
 
-## Private systems & architecture
-
-### AI-Native Agency OS
-
-A private, founder-controlled operating platform for the engineering studio—not a public SaaS product.
-
-Its architecture brings together a Next.js Founder Console, FastAPI domain services, PostgreSQL-backed business state, Redis-backed coordination, governed workforce and capability models, persisted execution records, worker leases and recovery, tenant isolation, audit trails and founder approval for high-impact actions.
-
-Recent engineering areas include trusted API Gateway ingress, task-identity and capability-broker boundaries, immutable-provenance hardening and AWS Terraform security controls.
-
-**Cloud readiness is not cloud deployment.** AWS architecture and Amplify compatibility have been assessed and validated offline at repository level. No AWS account or cloud resources have been provisioned, and live cloud operation is not claimed. The repository is private and intentionally not linked here.
-
 ## Technical toolkit
 
 | Area | Technologies |
