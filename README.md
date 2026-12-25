@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://studio.asaifali-studio.workers.dev">Portfolio</a>
   &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/sk-asaif-ali-134873243/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/asaif-ali-134873243/">LinkedIn</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/AsaifAli">GitHub</a>
 </p>
@@ -126,7 +126,7 @@ Recent engineering work includes trusted API Gateway ingress, task-identity and 
 ## Connect
 
 - **Portfolio:** [AI Engineering Studio](https://studio.asaifali-studio.workers.dev)
-- **LinkedIn:** [Asaif Ali](https://www.linkedin.com/in/sk-asaif-ali-134873243/)
+- **LinkedIn:** [Asaif Ali](https://www.linkedin.com/in/asaif-ali-134873243/)
 - **GitHub:** [@AsaifAli](https://github.com/AsaifAli)
 
 ---
